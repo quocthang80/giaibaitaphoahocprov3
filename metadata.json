@@ -1,0 +1,5 @@
+{
+  "name": "Trợ lý Giải Đề Hóa học",
+  "description": "Một ứng dụng web sử dụng AI để phân tích và giải chi tiết các bài thi hóa học từ file ảnh, DOCX, hoặc PDF, sau đó xuất kết quả ra file PDF với các công thức được hiển thị đẹp mắt bằng KaTeX.",
+  "requestFramePermissions": []
+}
